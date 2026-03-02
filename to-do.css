@@ -1,0 +1,134 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+    box-sizing: border-box;
+}
+
+.container {
+    width: 100%;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #153677, #4e085f);
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+}
+
+.to-do-app {
+    width: 100%;
+    max-width: 540px;
+    height: 50vh;
+    background-color: #fff;
+    margin: 80px auto;
+    padding: 40px 30px;
+    border-radius: 10px;
+}
+
+.to-do-app h2 {
+    color: #002765;
+    display: flex;
+    align-items: center;
+}
+
+.to-do-app img {
+    width: 40px;
+    margin-left: 5px;
+}
+
+.add-list {
+    display: flex;
+    gap: 2px;
+    margin-top: 13px;
+    padding-left: 20px;
+    background: #edeef0;
+    border-radius: 30px;
+}
+
+input {
+    flex: 1;
+    border: none;
+    outline: none;
+    background: transparent;
+    padding: 10px;
+    font-weight: 14px;
+}
+
+.add-list button {
+    border: none;
+    outline: none;
+    padding: 16px 50px;
+    background: #f45240;
+    font-size: 16px;
+    font-weight: 500;
+    cursor: pointer;
+    border-radius: 40px;
+    transition: 0.2s ease-in;
+}
+
+.add-list button:hover {
+    transform: scale(1.03);
+}
+
+.list {
+    display: flex;
+    margin-top: 12px;
+    margin-left: 17px;
+
+}
+
+.list ul {
+    list-style-type: none;
+    font-size: 18px;
+
+
+
+}
+
+.list ul li {
+    display: flex;
+    width: 400px;
+    gap: 4px;
+    padding: 12px 8px;
+    user-select: none;
+    cursor: pointer;
+    position: relative;
+
+
+}
+.list ul .checked{
+    color: #555;
+    text-decoration: line-through;
+}
+.list ul .checked::before{
+    background-image: url(imgs/icons8-checked-radio-button-48.png);
+
+
+}
+
+.list ul li::before{
+    content: '';
+    position: absolute;
+    height: 17px;
+    width: 17px;
+    border-radius: 50%;
+    background-image: url(imgs/unchecked-todo.png);
+    background-size: cover;
+    background-position: center;
+    top: 13px;
+    left: -13px;
+
+}
+.list ul li span{
+    position: absolute;
+    right: 0;
+    top: 10px;
+    width: 23px;
+    height: 23px;
+    font-size: 22px;
+    color: #555;
+    text-align: center;
+    border-radius: 50%;
+}
+.list ul li span:hover{
+    background: #edeef0;
+}
